@@ -23,7 +23,7 @@
 
 India has an estimated **101 million adults with diabetes and 315 million with hypertension** (ICMR-INDIAB, 2023), and the two often come together. Care happens in short OPD visits weeks or months apart; between visits the clinician sees nothing. Remote-monitoring programmes run by hospital chains, digital-health companies, insurers and employers now collect home readings, but a care coordinator with thousands of readings a day cannot tell **who to call this week, why, and what to change**.
 
-HridayTwin turns that stream into a ranked, explained call list and a short list of tested care plans. Business value: fewer avoidable admissions, fewer coordinator minutes per patient, better HbA1c and BP control.
+HridayTwin turns that stream into a ranked, explained call list and a short list of simulated care plans for clinician review. Business value: fewer avoidable admissions, fewer coordinator minutes per patient, better HbA1c and BP control.
 
 | Adverse event (14-day horizon) | Typical Indian trigger the system can see |
 |---|---|
