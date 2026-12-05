@@ -1,0 +1,47 @@
+{
+  "2026": {
+    "role": "development",
+    "auroc": 0.7257,
+    "frozen_threshold": 0.0941,
+    "alerts_per_100_patient_weeks": 10.0,
+    "window_sensitivity": 0.291,
+    "window_ppv": 0.131,
+    "events_with_a_scored_window": 567,
+    "event_level_sensitivity": 0.344,
+    "patients_alerted_at_least_once_pct": 28.3,
+    "mean_alerts_per_patient_per_26_weeks": 2.65,
+    "non_event_alerts_per_event_alert": 6.65,
+    "mean_predicted_risk": 0.0431,
+    "observed_event_rate": 0.0449
+  },
+  "11": {
+    "role": "confirmatory (threshold and settings not re-tuned)",
+    "auroc": 0.7281,
+    "frozen_threshold": 0.0941,
+    "alerts_per_100_patient_weeks": 10.8,
+    "window_sensitivity": 0.309,
+    "window_ppv": 0.125,
+    "events_with_a_scored_window": 559,
+    "event_level_sensitivity": 0.383,
+    "patients_alerted_at_least_once_pct": 30.5,
+    "mean_alerts_per_patient_per_26_weeks": 2.84,
+    "non_event_alerts_per_event_alert": 7.01,
+    "mean_predicted_risk": 0.0423,
+    "observed_event_rate": 0.0436
+  },
+  "37": {
+    "role": "confirmatory (threshold and settings not re-tuned)",
+    "auroc": 0.7256,
+    "frozen_threshold": 0.0941,
+    "alerts_per_100_patient_weeks": 9.07,
+    "window_sensitivity": 0.297,
+    "window_ppv": 0.138,
+    "events_with_a_scored_window": 528,
+    "event_level_sensitivity": 0.367,
+    "patients_alerted_at_least_once_pct": 28.5,
+    "mean_alerts_per_patient_per_26_weeks": 2.39,
+    "non_event_alerts_per_event_alert": 6.26,
+    "mean_predicted_risk": 0.0402,
+    "observed_event_rate": 0.0422
+  }
+}
