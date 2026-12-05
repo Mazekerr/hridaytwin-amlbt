@@ -1,4 +1,4 @@
-# HridayTwin: A personal digital twin for predicting adverse cardiometabolic events 
+# HridayTwin: A personal digital twin for predicting adverse cardiometabolic events in indian adults with diabetes and hypertension
 
 [![ci](https://github.com/Mazekerr/hridaytwin-amlbt/actions/workflows/ci.yml/badge.svg)](https://github.com/Mazekerr/hridaytwin-amlbt/actions/workflows/ci.yml) ![license](https://img.shields.io/badge/license-MIT-blue)
 
